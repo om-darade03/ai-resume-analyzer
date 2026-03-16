@@ -3,6 +3,7 @@
 A modern ATS Resume Analyzer built with React + Vite + Tailwind CSS.
 
 ## Features
+
 - PDF resume upload with drag & drop
 - ATS Score (0–100) with animated ring
 - Skills detection (18+ skills)
@@ -13,23 +14,18 @@ A modern ATS Resume Analyzer built with React + Vite + Tailwind CSS.
 
 ## Setup & Run
 
-```bash
 npm install
 npm run dev
-```
 
 Open http://localhost:5173
 
 ## Build for Production
 
-```bash
 npm run build
 npm run preview
-```
 
 ## Project Structure
 
-```
 src/
   components/
     Navbar.jsx        — Top navigation
@@ -42,9 +38,19 @@ src/
   App.jsx
   main.jsx
   index.css
-```
 
 ## Tech Stack
+
 - React 18 + Vite
 - Tailwind CSS
 - pdfjs-dist (PDF text extraction)
+
+---
+
+## 👨‍💻 Developer
+
+**Om Darade**
+- GitHub: @om-darade03
+- Email: daradeom235@gmail.com
+
+> Made with ❤️ by Om Darade
