@@ -1,0 +1,27 @@
+/* Light theme support */
+.theme-light {
+  --bg-primary: #f8f8fc;
+  --bg-secondary: #f0f0f8;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f5f5fd;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-accent: rgba(99, 102, 241, 0.35);
+  --text-primary: #0f0f1a;
+  --text-secondary: #4a4a6a;
+  --text-muted: #9999bb;
+  --glow: rgba(99, 102, 241, 0.08);
+}
+
+.theme-light body::before {
+  background-image:
+    linear-gradient(rgba(99, 102, 241, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+}
+
+.theme-light .navbar--scrolled {
+  background: rgba(248, 248, 252, 0.9);
+}
+
+.theme-light .home__loading-overlay {
+  background: rgba(248, 248, 252, 0.85);
+}

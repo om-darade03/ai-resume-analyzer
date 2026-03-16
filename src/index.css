@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Satoshi', sans-serif;
+  background: #060612;
+  color: #f0eef8;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: 'Clash Display', sans-serif;
+}
+
+/* Mesh gradient background */
+.mesh-bg {
+  background: #060612;
+  background-image:
+    radial-gradient(at 20% 20%, hsla(253, 80%, 18%, 0.7) 0px, transparent 55%),
+    radial-gradient(at 80% 10%, hsla(210, 70%, 15%, 0.6) 0px, transparent 50%),
+    radial-gradient(at 60% 80%, hsla(280, 60%, 12%, 0.5) 0px, transparent 50%);
+}
+
+/* Score ring animation */
+@keyframes scoreRing {
+  from { stroke-dashoffset: 314; }
+  to { stroke-dashoffset: var(--target-offset); }
+}
+
+.score-ring {
+  animation: scoreRing 1.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Fade slide up */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fadeSlideUp 0.5s ease forwards;
+}
+
+.fade-up-1 { animation-delay: 0.1s; opacity: 0; }
+.fade-up-2 { animation-delay: 0.2s; opacity: 0; }
+.fade-up-3 { animation-delay: 0.3s; opacity: 0; }
+.fade-up-4 { animation-delay: 0.4s; opacity: 0; }
+
+/* Skill badge shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Loading dots */
+@keyframes loadingDot {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+.loading-dot:nth-child(1) { animation: loadingDot 1.2s ease infinite 0s; }
+.loading-dot:nth-child(2) { animation: loadingDot 1.2s ease infinite 0.2s; }
+.loading-dot:nth-child(3) { animation: loadingDot 1.2s ease infinite 0.4s; }
+
+/* Drop zone pulse */
+@keyframes borderPulse {
+  0%, 100% { border-color: rgba(139, 92, 246, 0.4); }
+  50% { border-color: rgba(139, 92, 246, 0.9); }
+}
+
+.dropzone-active {
+  animation: borderPulse 1s ease infinite;
+}
+
+/* Progress bar */
+@keyframes progressFill {
+  from { width: 0%; }
+  to { width: var(--target-width); }
+}
+
+.progress-fill {
+  animation: progressFill 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+::-webkit-scrollbar-thumb { background: rgba(139,92,246,0.4); border-radius: 3px; }
